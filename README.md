@@ -35,8 +35,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=dwayne-dcosta&show_icons=true&count_private=true&hide_border=true&bg_color=090d16&title_color=22d3ee&icon_color=10b981&text_color=cbd5e1" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dwayne-dcosta&layout=compact&count_private=true&hide_border=true&bg_color=090d16&title_color=22d3ee&text_color=cbd5e1" height="165" alt="Top Languages" />
+<img src="./assets/stats.svg" width="100%" alt="Engineering Activity & Language Distribution" />
 
 <br />
 
