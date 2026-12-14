@@ -3,7 +3,7 @@ import os
 import urllib.request
 from datetime import datetime, timezone
 
-TOKEN = os.environ["METRICS_TOKEN"]
+TOKEN = os.environ["METRICS_TOKEN"].strip()
 
 QUERY = """
 query {
