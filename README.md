@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:090d16&height=180&section=header&text=Dwayne%20D'costa&fontSize=42&fontColor=22d3ee&fontAlignY=38&desc=AI%20Solutions%20Architect%20%E2%80%A2%20Edge%20ML%20%26%20Systems%20Researcher&descSize=16&descColor=94a3b8&descAlignY=62" width="100%" alt="Dwayne D'costa" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:090d16&height=180&section=header&text=Dwayne%20D'costa&fontSize=42&fontColor=22d3ee&fontAlignY=38&desc=AI%20Solutions%20Architect%20%E2%80%A2%20Edge%20ML%20%26amp%3B%20Systems%20Researcher&descSize=16&descColor=94a3b8&descAlignY=62" width="100%" alt="Dwayne D'costa" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dwayne--dcosta-090d16?style=flat-square&logo=linkedin&logoColor=22d3ee)](https://linkedin.com/in/dwayne-dcosta)
 [![X](https://img.shields.io/badge/X-@dwayne68367-090d16?style=flat-square&logo=x&logoColor=22d3ee)](https://x.com/dwayne68367)
